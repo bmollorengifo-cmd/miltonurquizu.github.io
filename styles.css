@@ -1,0 +1,210 @@
+/* Estilos generales */
+:root {
+    --color-primario: #8B4513; /* Marrón tierra (como el pan) */
+    --color-secundario: #FFDAB9; /* Melocotón claro (suavidad) */
+    --color-acento: #A0522D; /* Marrón más oscuro (detalle) */
+    --color-texto: #333;
+    --color-fondo: #FFF8DC; /* Crema suave */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif; /* Usaremos una fuente simple por defecto */
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Encabezado y Navegación */
+header {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: var(--color-acento);
+    border-radius: 5px;
+}
+
+/* Estilos de Secciones */
+main section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* Sección HERO (Inicio) */
+.hero {
+    background-color: var(--color-secundario);
+    padding: 100px 5%;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('tu_imagen_de_fondo.jpg'); /* Opcional: añade una imagen de fondo */
+    background-size: cover;
+    color: var(--color-primario);
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.cta-button {
+    background-color: var(--color-acento);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: var(--color-primario);
+    transform: scale(1.05);
+}
+
+/* Sección de Productos */
+.products {
+    background-color: white;
+}
+
+.products h3 {
+    margin-bottom: 40px;
+    color: var(--color-primario);
+    font-size: 2em;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.product-item {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    transition: transform 0.3s;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.product-item h4 {
+    color: var(--color-acento);
+    margin: 15px 0 10px;
+}
+
+/* Esto es un placeholder para las imágenes */
+.product-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Sección de Contacto */
+.contact {
+    background-color: var(--color-secundario);
+}
+
+.contact h3 {
+    color: var(--color-primario);
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input, .contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact button {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.contact button:hover {
+    background-color: var(--color-acento);
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--color-primario);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+.socias{
+    width: 350px;
+    height: 200px;
+    border-radius: 10%;
+}
